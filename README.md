@@ -12,7 +12,3 @@ Hands-on networking labs built with Cisco Packet Tracer as I learn.
 
 - Cisco Packet Tracer
 
-## How to Open a Lab
-
-1. Download the `.pkt` file.
-2. Open it in Cisco Packet Tracer.
